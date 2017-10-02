@@ -14,6 +14,7 @@ The directory structure structure is almost self explanatory:
 
 It's also a good idea to install or use a JSON prettifier (like the [JSTool](http://www.sunjw.us/jstoolnpp/) for Notepad++), because the generated data.json file is not very readable when written by the _Grunt_ tool.
 
-In addition the _grunt-utopia-data_ plugin is needed. It can be found at [https://github.com/ComaToes/grunt-utopia-data](grunt-utopia-data on GitHub).
+In addition the _grunt-utopia-data_ plugin is needed. It can be found at [grunt-utopia-data on GitHub](https://github.com/ComaToes/grunt-utopia-data).
 
-The installation command should be _npm install grunt-utopia-data --save-dev_
+The installation command should be 
+   _npm install grunt-utopia-data --save-dev_
