@@ -13,3 +13,7 @@ The directory structure structure is almost self explanatory:
 * **staw-utopia** holds the - via _Grunt_ - generated files and should not be edited as the changes to those files will be overwritten the next time _Grunt_ is used
 
 It's also a good idea to install or use a JSON prettifier (like the [JSTool](http://www.sunjw.us/jstoolnpp/) for Notepad++), because the generated data.json file is not very readable when written by the _Grunt_ tool.
+
+In addition the _grunt-utopia-data_ plugin is needed. It can be found at [https://github.com/ComaToes/grunt-utopia-data](grunt-utopia-data on GitHub).
+
+The installation command should be _npm install grunt-utopia-data --save-dev_
